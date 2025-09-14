@@ -1,4 +1,4 @@
 # DS-Assignment-5
 Assignment 5 of DS
-\nRiddhima Agrawal
-\n1024240068
+Riddhima Agrawal
+1024240068
